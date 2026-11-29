@@ -1,0 +1,40 @@
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #6366f1;
+  --correct: #22c55e;
+  --wrong: #ef4444;
+  /* Answer option colors A/B/C/D. Validated with the dataviz palette checker
+     (CVD separation, lightness band, contrast) on the dark surface. Green is
+     kept for "correct" only. */
+  --opt-a: #ef4444;
+  --opt-b: #3b82f6;
+  --opt-c: #d97706;
+  --opt-d: #a855f7;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { margin: 0; height: 100%; }
+
+body { background: var(--bg); }
+
+.screen { min-height: 100%; padding: 16px; }
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.muted { color: var(--muted); }
+
+a { color: #a5b4fc; }
+code { font-family: ui-monospace, monospace; font-size: 0.9em; }

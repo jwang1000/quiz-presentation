@@ -1,0 +1,72 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "session": {
+      ".read": true,
+      ".write": "auth != null && auth.token.email == 'host@quiz-presentation.example'",
+      "status": {
+        ".validate": "newData.isString() && (newData.val() == 'idle' || newData.val() == 'active' || newData.val() == 'ended')"
+      },
+      "currentSlide": {
+        ".validate": "newData.isNumber() && newData.val() >= 0"
+      },
+      "currentQuestion": {
+        ".validate": "newData.isString()"
+      },
+      "updatedAt": {
+        ".validate": "newData.isNumber()"
+      },
+      "$other": {
+        ".validate": true
+      }
+    },
+    "participants": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.token.email == 'host@quiz-presentation.example'",
+      "$uid": {
+        ".write": "auth != null && auth.uid == $uid && root.child('session/status').val() == 'active'",
+        ".validate": "newData.hasChildren(['name', 'joinedAt'])",
+        "name": {
+          ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20"
+        },
+        "joinedAt": {
+          ".validate": "newData.isNumber()"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "answers": {
+      ".read": "auth != null && auth.token.email == 'host@quiz-presentation.example'",
+      ".write": "auth != null && auth.token.email == 'host@quiz-presentation.example'",
+      "$qid": {
+        "$uid": {
+          ".read": "auth != null && auth.uid == $uid",
+          ".write": "auth != null && auth.uid == $uid && root.child('session/status').val() == 'active' && root.child('participants/' + $uid).exists() && root.child('session/currentQuestion').val() == $qid && root.child('session/questions/' + $qid + '/state').val() == 'open' && (!root.child('session/questions/' + $qid + '/timeLimit').exists() || now <= root.child('session/questions/' + $qid + '/openedAt').val() + root.child('session/questions/' + $qid + '/timeLimit').val() * 1000 + 2000)",
+          ".validate": "newData.hasChildren(['choice', 'answeredAt'])",
+          "choice": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 3 && newData.val() % 1 == 0"
+          },
+          "answeredAt": {
+            ".validate": "newData.val() == now"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    },
+    "answered": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.token.email == 'host@quiz-presentation.example'",
+      "$qid": {
+        "$uid": {
+          ".write": "auth != null && auth.uid == $uid && root.child('session/status').val() == 'active' && root.child('participants/' + $uid).exists() && root.child('session/currentQuestion').val() == $qid && root.child('session/questions/' + $qid + '/state').val() == 'open' && (!root.child('session/questions/' + $qid + '/timeLimit').exists() || now <= root.child('session/questions/' + $qid + '/openedAt').val() + root.child('session/questions/' + $qid + '/timeLimit').val() * 1000 + 2000)",
+          ".validate": "newData.val() == true"
+        }
+      }
+    }
+  }
+}

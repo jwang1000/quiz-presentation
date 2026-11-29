@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect x="20" y="40" width="240" height="150" rx="10" fill="#1e293b" stroke="#6366f1" stroke-width="4"/>
+  <rect x="120" y="190" width="40" height="30" fill="#334155"/>
+  <rect x="80" y="220" width="120" height="10" rx="5" fill="#334155"/>
+  <text x="140" y="125" font-family="sans-serif" font-size="34" font-weight="700" fill="#f1f5f9" text-anchor="middle">Q?</text>
+  <rect x="290" y="90" width="90" height="170" rx="14" fill="#1e293b" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="302" y="112" width="30" height="30" rx="5" fill="#ef4444"/>
+  <rect x="338" y="112" width="30" height="30" rx="5" fill="#3b82f6"/>
+  <rect x="302" y="150" width="30" height="30" rx="5" fill="#eab308"/>
+  <rect x="338" y="150" width="30" height="30" rx="5" fill="#22c55e"/>
+  <path d="M265 150 Q 278 140 288 150" stroke="#94a3b8" stroke-width="3" fill="none"/>
+</svg>
