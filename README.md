@@ -52,11 +52,14 @@ Edit [`src/slides.json`](src/slides.json). Slide types:
 { "type": "leaderboard", "title": "…", "notes": "…" }
 ```
 
+- A "get ready" slide showing just the question is added automatically before
+  every question, so slide numbers on screen are higher than in the file.
 - `correct` is the 0-based index into `options` (2–4 options).
 - `timeLimit` (seconds) is optional; without it the host closes answers.
 - Question `id`s must be unique — answers are stored under them. Don't rename
   ids mid-session.
-- `showJoinQR` shows a QR code + address for `#/join` (in place of an image).
+- `showJoinQR` shows a QR code + address for `#/join`, next to the `image` if
+  there is one. While the session is live, the slide also lists who has joined.
 - Images go in `public/images/`; reference them without a leading `/`.
 - `notes` are shown only on the host screen.
 

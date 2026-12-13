@@ -6,13 +6,19 @@
   // secondsLeft: countdown for an open timed question, else null.
   let { slide, number, total, q = {}, playerCount = 0, secondsLeft = null } = $props();
 
+  // Long questions or answers get smaller text so everything fits the slide.
+  const longest = $derived(Math.max(...slide.options.map((o) => o.length)));
+  const size = $derived(
+    longest > 60 ? 'small' : longest > 28 || slide.prompt.length > 110 ? 'medium' : ''
+  );
+
   const revealed = $derived(q.state === 'revealed');
   const counts = $derived(q.counts ?? []);
   const totalAnswers = $derived(counts.reduce((a, b) => a + (b ?? 0), 0));
   const pct = (i) => (totalAnswers ? Math.round(((counts[i] ?? 0) / totalAnswers) * 100) : 0);
 </script>
 
-<div class="question">
+<div class="question {size}">
   <div class="top">
     <div class="meta">Question {number} of {total}</div>
     {#if q.state === 'open' && secondsLeft !== null}
@@ -116,6 +122,13 @@
     font-size: 2.8cqw;
     transition: opacity 0.3s;
   }
+  .medium h1 { font-size: 3.5cqw; }
+  .medium .option { font-size: 2.2cqw; padding: 1.5cqw 2cqw; }
+  .small { gap: 1.5cqw; }
+  .small h1 { font-size: 3.2cqw; }
+  .small .options { gap: 1.5cqw; }
+  .small .option { font-size: 1.9cqw; padding: 1.2cqw 1.8cqw; gap: 1.5cqw; }
+  .small .letter { width: 3.6cqw; height: 3.6cqw; }
   .options.revealed .option { background: var(--surface); }
   .bar {
     position: absolute;

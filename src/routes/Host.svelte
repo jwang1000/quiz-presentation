@@ -19,7 +19,7 @@
     endSession,
     resetSession,
   } from '../lib/session.svelte.js';
-  import { roster, watchRoster, watch } from '../lib/quiz.svelte.js';
+  import { roster, watchRoster, watch, joinedPeople } from '../lib/quiz.svelte.js';
   import { keepAwake } from '../lib/wakelock.js';
   import { scoreQuestion, standings } from '../lib/scoring.js';
   import { downloadResultsCsv } from '../lib/export.js';
@@ -45,11 +45,7 @@
     if (authState.isHost) watchRoster();
   });
 
-  const people = $derived(
-    Object.entries(roster.list)
-      .map(([uid, p]) => ({ uid, ...p }))
-      .sort((a, b) => (a.joinedAt ?? 0) - (b.joinedAt ?? 0))
-  );
+  const people = $derived(joinedPeople());
 
   let currentAnswers = $state({});
   const currentQid = $derived(slide.type === 'question' ? slide.id : null);
@@ -174,6 +170,7 @@
   }
 
   function label(s) {
+    if (s.type === 'intro') return `Get ready: Q${questions.indexOf(s.question) + 1}`;
     if (s.type === 'question') return `Q${questions.indexOf(s) + 1}: ${s.prompt}`;
     if (s.type === 'leaderboard') return `🏆 ${s.title ?? 'Leaderboard'}`;
     return s.title ?? '(untitled)';
@@ -263,7 +260,14 @@
       <section class="main">
         <div class="label">Slide {index + 1} of {slides.length}</div>
         <Stage inline>
-          <Slide {slide} {q} playerCount={people.length} secondsLeft={left} {entries} />
+          <Slide
+            {slide}
+            {q}
+            playerCount={people.length}
+            secondsLeft={left}
+            {entries}
+            people={isActive ? people : undefined}
+          />
         </Stage>
 
         {#if currentQid}

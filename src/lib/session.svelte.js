@@ -4,7 +4,7 @@
 //     status:          'idle' | 'active' | 'ended'   (missing = idle)
 //                      idle: not started — nobody can join or answer
 //                      active: running; ended: answers locked, final results
-//     currentSlide:    number        index into slides.json
+//     currentSlide:    number        index into slides (lib/slides.js)
 //     currentQuestion: string|null   question id when a question slide is up
 //     updatedAt:       server timestamp
 //     questions/{qid}/

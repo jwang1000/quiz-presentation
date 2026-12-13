@@ -49,7 +49,23 @@ function validate(list) {
   return { slides: list, errors };
 }
 
-export const { slides, errors: slideErrors } = validate(raw);
+const { slides: authored, errors: slideErrors } = validate(raw);
+export { slideErrors };
+
+// Each question is preceded by a generated "intro" slide showing only its
+// prompt, so participants can get ready before answers open.
+export const slides = authored.flatMap((s) =>
+  s.type === 'question'
+    ? [
+        {
+          type: 'intro',
+          question: s,
+          notes: 'Read the question aloud. Answers open when you go to the next slide.',
+        },
+        s,
+      ]
+    : [s]
+);
 
 export const questions = slides.filter((s) => s.type === 'question');
 

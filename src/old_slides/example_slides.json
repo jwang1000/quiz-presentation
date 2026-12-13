@@ -1,0 +1,82 @@
+[
+  {
+    "type": "content",
+    "title": "Welcome to the Quiz",
+    "body": "Grab your phone and join at the address below.",
+    "showJoinQR": true,
+    "notes": "Wait for everyone to join before starting."
+  },
+  {
+    "type": "content",
+    "title": "How it works",
+    "bullets": [
+      "Questions appear on this screen",
+      "Answer on your phone — tap A, B, C or D",
+      "Faster correct answers earn more points",
+      "Check the leaderboard between rounds"
+    ],
+    "image": "images/phone-quiz.svg",
+    "imageAlt": "A big screen showing a question and a phone with four colored answer buttons",
+    "notes": "Walk through the flow. Emphasise that speed matters, but only for correct answers."
+  },
+  {
+    "type": "question",
+    "id": "q1",
+    "prompt": "What is the capital of France?",
+    "options": [
+      "Berlin",
+      "Paris",
+      "Rome",
+      "Madrid"
+    ],
+    "correct": 1,
+    "timeLimit": 20,
+    "notes": "Easy warm-up. Expect nearly everyone to get this."
+  },
+  {
+    "type": "question",
+    "id": "q2",
+    "prompt": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Mars",
+      "Mercury"
+    ],
+    "correct": 2,
+    "image": "images/mars.svg",
+    "imageAlt": "A reddish planet",
+    "notes": "The red colour comes from iron oxide (rust) on the surface."
+  },
+  {
+    "type": "content",
+    "title": "Fun fact: Mars",
+    "image": "images/mars.svg",
+    "imageAlt": "A reddish planet",
+    "notes": "Image-only layout example. Mars has the tallest volcano in the solar system, Olympus Mons."
+  },
+  {
+    "type": "leaderboard",
+    "title": "Halftime standings"
+  },
+  {
+    "type": "question",
+    "id": "q3",
+    "prompt": "Is the Great Wall of China visible from the Moon with the naked eye?",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correct": 1,
+    "timeLimit": 15,
+    "notes": "Common myth — it is NOT visible from the Moon."
+  },
+  {
+    "type": "leaderboard",
+    "title": "Final results"
+  },
+  {
+    "type": "content",
+    "title": "Thanks for playing!"
+  }
+]

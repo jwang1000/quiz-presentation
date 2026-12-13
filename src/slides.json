@@ -1,75 +1,515 @@
 [
   {
     "type": "content",
-    "title": "Welcome to the Quiz",
-    "body": "Grab your phone and join at the address below.",
+    "title": "Packing For Mars",
+    "body": "Scan the QR code or go to the URL below",
     "showJoinQR": true,
+    "image": "images/mars.svg",
     "notes": "Wait for everyone to join before starting."
   },
   {
     "type": "content",
     "title": "How it works",
     "bullets": [
-      "Questions appear on this screen",
-      "Answer on your phone — tap A, B, C or D",
-      "Faster correct answers earn more points",
-      "Check the leaderboard between rounds"
+      "Questions appear on this screen and answer on your phone",
+      "Faster correct answers earn more points"
     ],
     "image": "images/phone-quiz.svg",
     "imageAlt": "A big screen showing a question and a phone with four colored answer buttons",
     "notes": "Walk through the flow. Emphasise that speed matters, but only for correct answers."
   },
   {
+    "type": "content",
+    "title": "Packing for Mars by Mary Roach",
+    "bullets": [
+      "What things do we need to survive and thrive?",
+      "What happens to you when you can't walk for a year?",
+      "What if you vomit in your helmet during a space walk?",
+      "Yes, there were quite a few gross things in this book"
+    ],
+    "notes": "• Packing for Mars by Mary Roach is an exploration of the effects of travelling to (and living in) space\n\n• What things do we need to survive and thrive? What happens to you when you can't walk for a year, and what if you vomit in your helmet during a space walk?"
+  },
+  {
+    "type": "content",
+    "title": "How do you select an astronaut?",
+    "bullets": [
+      "Weeks or months together in close quarters",
+      "Need a “capacity to tolerate boredom and low levels of stimulation”",
+      "Snoring can get you eliminated"
+    ],
+    "notes": "• Like hiring for any job, you need to make sure that future astronauts are going to fit in and have the right attributes, especially for spending weeks or months together in close quarters\n\n• Space Shuttle-era document from NASA: astronauts should have “capacity to tolerate boredom and low levels of stimulation”\n\n• snoring can get you eliminated - if too loud, you wake everyone up"
+  },
+  {
+    "type": "content",
+    "title": "JAXA astronaut recruitment process",
+    "bullets": [
+      "Several candidates all spend one week together in isolation",
+      "Including some interesting tests…"
+    ],
+    "notes": "• Author Mary Roach watched one stage of the JAXA (Japan Aerospace Exploration Agency) astronaut recruitment process - several candidates all spend one week together in isolation, including some interesting tests…"
+  },
+  {
     "type": "question",
     "id": "q1",
-    "prompt": "What is the capital of France?",
+    "prompt": "How did JAXA test astronaut candidates to see how they hold up under stress and isolation?",
     "options": [
-      "Berlin",
-      "Paris",
-      "Rome",
-      "Madrid"
+      "Sit through 72 straight hours of karaoke",
+      "Fold 1,000 paper cranes",
+      "Eat a bowl of natto (stinky fermented soybeans) without making a face",
+      "Build a scale model of the ISS while wearing spacesuit gloves"
     ],
     "correct": 1,
-    "timeLimit": 20,
-    "notes": "Easy warm-up. Expect nearly everyone to get this."
+    "timeLimit": 30,
+    "notes": "• Folding 1,000 cranes is slow, repetitive work. Evaluators checked whether candidates' folding got sloppier as the days wore on, which showed how they handled stress and boredom."
+  },
+  {
+    "type": "content",
+    "title": "Fitting in with the crew",
+    "bullets": [
+      "90% of a typical ISS mission is rote maintenance",
+      "One applicant was previously eliminated because he was unable to express his irritation",
+      "Another was eliminated because he expressed too much irritation",
+      "Going to Mars requires someone \"aggressive\" and \"creative\""
+    ],
+    "notes": "• has reason - 90% of typical ISS mission is rote maintenance\n\n• one applicant previously eliminated because he was unable to express his irritation and acted it out passively, another because he expressed too much irritation\n\n• going to Mars - need someone aggressive, creative - 20 minute radio transmission lag time, can't rely on ground control in an emergency"
+  },
+  {
+    "type": "content",
+    "title": "Mars takes a long time",
+    "bullets": [
+      "A trip to Mars is going to be very long, estimates are about 500 days",
+      "Simulations on Earth show this time affects human psychology",
+      "Russia, 1999: SFINCSS (Simulated Flight of International Crew on Space Station)",
+      "\"Irrational antagonism\" happens between people isolated together for more than ~6 weeks"
+    ],
+    "notes": "• A trip to Mars is going to be very long - estimate about 500 days - space agencies have run simulations like these on Earth to see the effect on human psychology\n\n• SFINCSS (simulated flight of international crew on space station) - 1999, stories of drunken brawling and sexual assault leaked to the press\n\n• irrational antagonism - what happens between people isolated together for more than ~6 weeks"
+  },
+  {
+    "type": "content",
+    "title": "Dealing with being isolated",
+    "bullets": [
+      "When you get frustrated, psychologists see 3 common ways to vent your frustrations",
+      "Venting at your crewmates is bad - you can't leave",
+      "Venting at mission control is the most common",
+      "Venting at yourself usually manifests as depression"
+    ],
+    "notes": "• can vent at others, mission control, or yourself\n\n• venting at your crewmates is bad - you can't leave, and ultimately you need to rely on your crewmates to stay alive\n\n• vent at mission control is the most common - “displacement” in psychology\n\n• vent at yourself - aka depression"
+  },
+  {
+    "type": "content",
+    "title": "We need to know more",
+    "bullets": [
+      "With these findings, it makes sense that we need to learn as much as possible before going to Mars",
+      "We can do a shorter trip by going to the Moon first",
+      "That's still a big commitment, so we should simulate a Moon mission"
+    ],
+    "notes": "• Naturally we need to plan for a moon mission, but that means simulate a moon mission first!"
   },
   {
     "type": "question",
     "id": "q2",
-    "prompt": "Which planet is known as the Red Planet?",
+    "prompt": "Which location does NASA use to simulate a Moon outpost?",
     "options": [
-      "Venus",
-      "Jupiter",
-      "Mars",
-      "Mercury"
+      "Death Valley, California",
+      "Haleakala Crater, Maui, Hawai'i",
+      "Devon Island in the Canadian Arctic",
+      "A fully enclosed building at NASA Ames Research Center"
     ],
     "correct": 2,
-    "image": "images/mars.svg",
-    "imageAlt": "A reddish planet",
-    "notes": "The red colour comes from iron oxide (rust) on the surface."
+    "timeLimit": 30,
+    "notes": "• The Haughton-Mars Project uses Devon Island's crater and harsh, barren landscape to test equipment, vehicles, and procedures."
   },
   {
     "type": "content",
-    "title": "Fun fact: Mars",
-    "image": "images/mars.svg",
-    "imageAlt": "A reddish planet",
-    "notes": "Image-only layout example. Mars has the tallest volcano in the solar system, Olympus Mons."
+    "title": "Devon Island",
+    "bullets": [
+      "Far from supplies and completely uninhabited",
+      "Doing science here (like geology) is a lesson in extreme planning",
+      "We can figure out procedural problems while still on Earth",
+      "High autonomy = generally happier and more creative astronauts"
+    ],
+    "notes": "• Devon Island is far from supplies (the book cites thousands of miles) and completely uninhabited, doing science here (like geology) is a lesson in extreme planning - better figure out the number of people needed for a mission, or how the rover performs, or amount of oxygen used, here rather than on the Moon or Mars\n\n• 2 week EVAs and trips to Mars - autonomy is the topic of the moment among space psychologists, astronauts often complain to flight surgeons about not being allowed to make their own schedules and decisions about their work\n\n• high autonomy = generally happier and more creative astronauts"
+  },
+  {
+    "type": "content",
+    "title": "Fun Fact",
+    "bullets": [
+      "Fun fact: There is oxygen in Canada, so why wear a spacesuit?",
+      "Burden the wearer and see what problems develop when doing tasks and using tools"
+    ],
+    "notes": "• fun fact: there is oxygen in Canada, so why wear a spacesuit at the simulated Moon base?\n\n• just need to burden the wearer and restrict their movements and field of view in the same manner as an astronaut will be burdened and restricted - see what problems develop when doing tasks and using tools"
   },
   {
     "type": "leaderboard",
-    "title": "Halftime standings"
+    "title": "Leaderboard"
   },
   {
     "type": "question",
     "id": "q3",
-    "prompt": "Is the Great Wall of China visible from the Moon with the naked eye?",
+    "prompt": "True or false: astronauts at the International Space Station experience zero gravity because they are too far from Earth to experience gravity",
     "options": [
-      "Yes",
-      "No"
+      "True",
+      "False"
     ],
     "correct": 1,
-    "timeLimit": 15,
-    "notes": "Common myth — it is NOT visible from the Moon."
+    "timeLimit": 20,
+    "notes": "• False: spacecraft like the ISS orbit at ~250 miles - Earth's gravity is only ~10% weaker than it is on the surface"
+  },
+  {
+    "type": "content",
+    "title": "So why do they experience 0g?",
+    "bullets": [
+      "Imagine throwing something like a baseball faster and faster",
+      "It falls to the ground further and further away",
+      "If you were able to throw it fast enough, it would keep falling but the Earth literally curves away from it at the same rate",
+      "You are in a continuous state of falling around the earth",
+      "When there's nothing to press against, you are weightless (unlike floating in water)"
+    ],
+    "notes": "• they don't fall to earth because they're going at orbital speed horizontally (throwing a baseball farther and farther analogy)\n\n• when there's nothing to press against, you are weightless\n\n• the “zero gravity” that astronauts experience is simply a continuous state of falling around the earth"
+  },
+  {
+    "type": "content",
+    "title": "How to test 0g on Earth?",
+    "bullets": [
+      "If something is following the same trajectory as an object in freefall, it (and its contents) should experience 0g",
+      "Parabolic flights allow for weightlessness for 20-35 seconds at the top of the arc",
+      "Can repeat this dive several times to accumulate several minutes of weightlessness over one flight"
+    ],
+    "notes": "• theorized - if a pilot flies the same parabolic arc as a suborbital rocket (or anything that is in “freefall”), without the effect of air resistance, then the passengers will experience weightlessness for anywhere from 20-35 seconds at the top of the arc\n\n• can repeat this dive several times to accumulate several minutes of weightlessness without needing to build rockets - still flown today\n\n• “like the Rapture in here every 30 seconds” - rise up off the floor again"
+  },
+  {
+    "type": "content",
+    "title": "Turns out everything floats",
+    "bullets": [
+      "From the parabolic flights: water in a cup became an “amoeboid mass” that levitates from the cup",
+      "Even a fuse doesn't work in 0g",
+      "“Everything has to have a bit of velcro on it, you're forever losing things”"
+    ],
+    "notes": "• water in a cup became an “amoeboid mass” that would levitate from the cup and envelop the face… “the fluid flowed into the sinuses as the subjects attempted to breathe. Choking - virtually a sense of drowning - was a common occurrence.”\n\n• Even a fuse doesn't work in 0g"
+  },
+  {
+    "type": "content",
+    "title": "Motion sickness too!",
+    "bullets": [
+      "Your eyes and vestibular system disagree because of 'otoliths'",
+      "Brain gets confused and responds by nauseating you for some reason",
+      "In 0g, the otoliths float around in the middle and bounce whenever you move your head"
+    ],
+    "notes": "• biology side - weightlessness/0g causes motion sickness in some people! really bad!\n\n• general motion sickness - sensory conflict, your eyes and vestibular system (sense of balance, posture, spatial orientation) disagree\n\n• i.e. in boat, eyes say you are sitting still but inner ear (otoliths, tiny calcium pebbles that rest atop hairs that line the vestibule of the inner ear) registers movement of the ship\n\n• brain gets confused and responds by nauseating you\n\n• in 0g, the otoliths (in all situations) float around in the middle, and turning your head makes them pingpong everywhere"
+  },
+  {
+    "type": "question",
+    "id": "q4",
+    "prompt": "Senator Jake Garn got so space sick on his 1985 shuttle flight that he became an informal unit of measurement. What does \"one Garn\" mean?",
+    "options": [
+      "The most space sick a person can possibly get",
+      "The amount of food one astronaut eats in a day",
+      "Ten minutes of continuous vomiting",
+      "The volume of a standard air-sickness bag"
+    ],
+    "correct": 0,
+    "timeLimit": 30,
+    "notes": "• The \"Garn scale\" is an informal astronaut joke. One Garn is the most incapacitated a person can be, and most astronauts rate in the tenths of a Garn."
+  },
+  {
+    "type": "content",
+    "title": "Motion sickness and spacewalks",
+    "bullets": [
+      "Can't clean up vomit while you are in the suit",
+      "Probably won't suffocate due to spacesuit design",
+      "Bigger issue is if you accidentally inhale or get it in your eyes"
+    ],
+    "notes": "• big problem with motion sickness, even bigger during a spacewalk!\n\n• can't clean it while you are in the suit\n\n• probably won't suffocate, suit has built in ways to purge air lines\n\n• bigger issue is if you accidentally inhale or get it in your eyes"
+  },
+  {
+    "type": "content",
+    "title": "The Mighty Astrochimp",
+    "bullets": [
+      "The classic, we default to testing with animals before humans",
+      "Astrochimps - chimp astronauts that went to space to test the space capsules",
+      "“Ham” and “Enos” sent up in 1961"
+    ],
+    "notes": "• Classic, default to sending up animals to test before humans\n\n• Astrochimps - chimp astronauts that went to space to test the space capsules, “Ham” and “Enos” (1961)"
+  },
+  {
+    "type": "question",
+    "id": "q5",
+    "prompt": "How were the Astrochimps used to test mental functioning in 0g?",
+    "options": [
+      "Electroencephalogram (EEG) measured their brain activity",
+      "Trained to pull levers on cue with banana pellets or electric shocks as reward/punishment",
+      "Video recording of the chimps' natural behaviour and reaction to 0g",
+      "All of the above"
+    ],
+    "correct": 1,
+    "timeLimit": 30,
+    "notes": "• it was 1961, not that sophisticated to do all of those! I'm sure they would have tried if they could lol"
+  },
+  {
+    "type": "content",
+    "title": "Ham and Enos",
+    "bullets": [
+      "Ham was beloved, first successful return by NASA",
+      "Enos was as unpopular as Ham was beloved, super mean",
+      "Astronaut Alan Shepard didn't like the Astrochimps going first"
+    ],
+    "notes": "• Ham was beloved, first successful return by NASA\n\n• Enos was as unpopular as Ham was beloved, super mean - nicknamed “Enos the Penis” because he was a dick\n\n• astronaut Alan Shepard actually didn't like this, “to be preceded by a chimpanzee was just a blow to their ego”"
+  },
+  {
+    "type": "content",
+    "title": "“That was a mindboggler”",
+    "body": "“To prove that a suit was safe for a man, we were going to test it on a chimp, but to prove the suit was safe for a chimp, we had to test it on a man” - Joe McMann, coauthor of U.S. Spacesuits",
+    "notes": "• “To prove that a suit was safe for a man, we were going to test it on a chimp, but to prove the suit was safe for a chimp, we had to test it on a man” - Joe McMann, U.S. Spacesuits coauthor, “That was a mindboggler”"
+  },
+  {
+    "type": "leaderboard",
+    "title": "Leaderboard"
+  },
+  {
+    "type": "question",
+    "id": "q6",
+    "prompt": "On Gemini VII in 1965, Frank Borman and Jim Lovell spent 14 days together in a tiny capsule. What couldn't they do the whole time?",
+    "options": [
+      "Talk to each other",
+      "Sleep at the same time",
+      "Bathe or change their clothes",
+      "Look out the window (since there were no windows)"
+    ],
+    "correct": 2,
+    "timeLimit": 30,
+    "notes": "• Gemini VII (Dec 4, 1965 launch): 2 men, 2 weeks, no bathing, same underwear. inside a pressure suit, inside a capsule so cramped that Lovell could not straighten his legs (Jim Lovell, commander of Apollo 13 later)"
+  },
+  {
+    "type": "content",
+    "title": "Even more hygiene studies",
+    "bullets": [
+      "Wright-Patterson Air Force Base in Ohio, Jan 1964 - Nov 1965",
+      "One team of subjects lived and slept in spacesuits and helmets for four weeks",
+      "By 10 hours, helmets were fully removed due to nauseating body odor",
+      "Men's body odor reached its “maximum height” at 7-10 days"
+    ],
+    "notes": "• Even more hygiene studies: Wright-Patterson AF Base in Ohio, Jan 1964 - Nov 1965\n\n• series of 9 experiments on minimal personal hygiene: “no bathing or sponging of the body, no shaving, no hair and nail grooming, no changing clothes and bed linen, use of substandard oral hygiene, and minimal use of wipes”\n\n• one team of subjects lived and slept in spacesuits and helmets for four weeks\n\n• by 10 hours, helmets were fully removed due to nauseating body odor - then body odors were forced out around the neck of the pressure suit\n\n• men's body odor reached its “maximum height” at 7-10 days, and then began to subside - research shows bacteria counts stabilize or even drop after 2 weeks (at roughly 3x as many colonies compared to freshly washed skin)"
+  },
+  {
+    "type": "content",
+    "title": "No showers in space",
+    "bullets": [
+      "We had hygiene studies because showers were a problem",
+      "Water floating in the air, ricocheting off your skin, or clinging to your concavities",
+      "Some cosmonauts wore snorkeling gear while showering",
+      "Modern day: no space showers, just wipe yourself with moistened towels and rinseless shampoo"
+    ],
+    "notes": "• we attempted showers in space, but these just left water floating in the air, ricocheting off your skin, or clinging to your concavities like mouth and nostrils - some cosmonauts wore snorkeling gear while showering\n\n• modern day, no space showers, just wipe yourself with moistened towels and rinseless shampoo\n\n• speaking of fecal bacteria… we need to handle using the bathroom in space!"
+  },
+  {
+    "type": "question",
+    "id": "q7",
+    "prompt": "NASA built a special training toilet to help astronauts learn to use it. What makes it unusual?",
+    "options": [
+      "It has manual control of the level of suction that pulls away “logs”",
+      "It has a camera inside the toilet bowl",
+      "It spins to simulate weightlessness",
+      "It gives a score out of 10, like Olympic judging"
+    ],
+    "correct": 1,
+    "timeLimit": 30,
+    "notes": "• It's the \"potty cam.\" Because there's no gravity to help, getting the seal right on a space toilet takes real precision."
+  },
+  {
+    "type": "content",
+    "title": "Using the toilet in space",
+    "bullets": [
+      "The opening to a space shuttle toilet is 4 inches across",
+      "Air flow in the toilet to help “pull” the logs away since there is no gravity"
+    ],
+    "notes": "• training potty at Johnson Space Center has a camera in the toilet bowl to… help you position yourself - the opening to a space shuttle toilet is 4 inches across (unlike 18 inch opening like normal toilets)\n\n• air flow in the toilet to help “pull” the logs away since there is no gravity"
+  },
+  {
+    "type": "content",
+    "title": "No urge to 'go' in space",
+    "bullets": [
+      "No early warning system like on Earth",
+      "Urine adheres to the walls of the bladder and doesn't activate the feeling",
+      "Astronauts should schedule regular toilet visits (yes, bowel movements too) even if they don't feel the urge",
+      "But before the toilet, there was the fecal bag, used on Gemini-Apollo missions"
+    ],
+    "notes": "• urge to go is different in space - no early warning system like on Earth, gravity causes liquid waste to accumulate on the floor of the bladder\n\n• 0g, urine adheres to the walls of the bladder, no early warning/urge until bladder is almost completely full\n\n• astronauts should schedule regular toilet visits even if they don't feel the urge - same with bowel movements\n\n• before the toilet, there was the fecal bag used on Gemini-Apollo missions"
+  },
+  {
+    "type": "question",
+    "id": "q8",
+    "prompt": "What special features were included in the fecal bag?",
+    "options": [
+      "A molded adhesive ring at the top of the bag, designed for the “average curvature” of an astronaut's cheeks",
+      "A “finger cot” to help “foster separation” of the bowel movement",
+      "A germicide packet that you need to manually squeeze into the bag and knead through the contents",
+      "All of the above"
+    ],
+    "correct": 3,
+    "timeLimit": 30,
+    "notes": "• Yes, this was a terrible process - took up to 45 mins per defecation"
+  },
+  {
+    "type": "question",
+    "id": "q9",
+    "prompt": "The Apollo 10 transcript includes an awkward exchange that starts with \"Give me a napkin quick.\" What was the problem?",
+    "options": [
+      "A bag of drinking water burst open",
+      "A floating piece of poop",
+      "A nosebleed in zero gravity",
+      "A leaking pen"
+    ],
+    "correct": 1,
+    "timeLimit": 30,
+    "notes": "• Nobody would claim who made it, funnily enough\n\n• “escapees”, free floating material, commonly plagued the crews\n\n• can insert Apollo 10 transcript - page 273"
+  },
+  {
+    "type": "content",
+    "title": "We need to test these toilets!",
+    "bullets": [
+      "If the space toilets break, the emergency backup is the fecal bag",
+      "Testing is done on the parabolic flights",
+      "Imagine needing to poop within a 20 second window of weightlessness"
+    ],
+    "notes": "• if the space toilets break, the emergency backup is the fecal bag\n\n• so we need to test these toilets! like mentioned, testing is done… on the parabolic flights\n\n• imagine setting up a screen, and then needing to poop within a 20 second window of weightlessness"
+  },
+  {
+    "type": "content",
+    "title": "Simulating poop",
+    "bullets": [
+      "Brownie mix, peanut butter, pumpkin pie filling, mashed potatoes - not great",
+      "Refried beans are surprisingly good"
+    ],
+    "notes": "• other ways to test zero gravity toilet - can try to simulate feces\n\n• brownie mix, peanut butter, pumpkin pie filling, mashed potatoes - not great\n\n• refried beans are surprisingly good (although protein content is too high), look and behave so much like human stool"
+  },
+  {
+    "type": "content",
+    "title": "Toilets and female astronauts",
+    "bullets": [
+      "Apparently difficulty of toilet design caused female astronauts to not be considered through a lot of history",
+      "But not all design, LBJ wrote “Let's stop this now” on a letter urging NASA to let female pilots apply",
+      "Enough about waste, we need to eat something to make it in the first place"
+    ],
+    "notes": "• odd factor of toilets - caused female astronauts to not be considered through a lot of history - couldn't use a condom-ended in-suit urine collection device\n\n• not to say misogyny wasn't a problem, LBJ wrote “Let's stop this now” on a letter urging NASA to let female pilots apply\n\n• well enough about waste, we need to eat things to make it in the first place!"
+  },
+  {
+    "type": "leaderboard",
+    "title": "Leaderboard"
+  },
+  {
+    "type": "content",
+    "title": "Food for astronauts",
+    "bullets": [
+      "Must be lightweight",
+      "Must be compact",
+      "Must be calorie dense",
+      "Food was often made into dense bite-sized chunks: food cubes"
+    ],
+    "notes": "• food to eat must be lightweight (every pound launched into space costs thousands of dollars to lift into orbit), must be compact (very little space - Gemini capsule was the size of the interior of a sports car), must be calorie dense as a result\n\n• food was often made into dense bite-sized chunks: food cubes"
+  },
+  {
+    "type": "question",
+    "id": "q10",
+    "prompt": "Why did early NASA food scientists coat food cubes with a gelatin or oil layer?",
+    "options": [
+      "To make them taste better",
+      "To stop crumbs from floating off",
+      "To make them last longer and avoid spoiling",
+      "To stop them from sticking together in storage"
+    ],
+    "correct": 1,
+    "timeLimit": 30,
+    "notes": "• crumbs are a big housekeeping issue, they can drift into a control panel or an eye"
+  },
+  {
+    "type": "content",
+    "title": "Food Cubes",
+    "bullets": [
+      "Consistently brought back despite poor reviews",
+      "Rehydrated with your own saliva",
+      "Even more unliked than food cubes: liquid diets"
+    ],
+    "notes": "• cube foods were consistently brought back, even though they needed to be rehydrated with your own saliva “by holding them in the mouth for 10 seconds”, were a predictable spirit dampener for weeklong missions\n\n• one thing was tested and found to be even more unliked: liquid diets (milkshakes only among other varieties tested)"
+  },
+  {
+    "type": "question",
+    "id": "q11",
+    "prompt": "Food cubes, liquid diets, meat tubes… which professionals helped develop early space food, which may explain why it was so terrible?",
+    "options": [
+      "Military caterers",
+      "Dentists",
+      "Prison cooks",
+      "Veterinarians"
+    ],
+    "correct": 3,
+    "timeLimit": 30,
+    "notes": "• a lot of early food science guys for NASA were military veterinarians… gee I wonder why the food was so terrible?"
+  },
+  {
+    "type": "content",
+    "title": "“Why can't we do that with astronauts?”",
+    "bullets": [
+      "Vets in charge of feeding research animals or livestock were mainly concerned with cost, ease of use, and avoiding health problems",
+      "Liking the food isn't a part of it",
+      "The mentality evidently carried over to NASA"
+    ],
+    "notes": "• vets in charge of feeding research animals or livestock were concerned with cost, ease of use, and avoiding health problems - liking the food isn't a part of it\n\n• “the vets would say, ‘when I feed animals, I just mix up a bag of feed and take it out there and they get everything they need. Why can't we do that with astronauts?'”"
+  },
+  {
+    "type": "content",
+    "title": "Even more extreme",
+    "bullets": [
+      "“If it were possible to find suitable astronauts who are obese”",
+      "“An obese person with 20 kilograms of fat… carries reserves of 184000 calories”",
+      "Think of the rocket fuel that could be saved by not launching any food at all!"
+    ],
+    "notes": "• that's not even the most extreme: professor of poultry husbandry at UCBerkeley, 1964:\n\n• “If it were possible to find suitable astronauts who are obese”, Lepkovsky begins, seemingly unaware that he is nuts. “An obese person with 20 kilograms of fat… carries reserves of 184000 calories. This would provide over 2900 calories daily for 90 days.” In other words: Think of the rocket fuel that could be saved by not launching any food at all!\n\n• overall though, trying out these different foods and diets is not a bad thing because we need to figure out what works for long trips - think outside the box"
+  },
+  {
+    "type": "content",
+    "title": "Think outside the box for long trips",
+    "bullets": [
+      "This \"extreme thinking\" does have its merits, because going to Mars is extreme by definition",
+      "What if astronauts could eat their dirty clothes?",
+      "4-man space crew would go through ~120 lbs of clothing in 90 days",
+      "For a 3 year Mars mission, that's 1440 lbs"
+    ],
+    "notes": "• NASA Ames is very… imaginative, naturally not all of it actually happens, but it is the think tank\n\n• what if astronauts could eat their dirty clothes? If laundry facilities are not available, 4-man space crew would go through ~120 lbs of clothing in 90 days. For 3 year Mars mission, that's 1440 lbs\n\n• USDA has prepared textile fibers from egg whites and chicken feathers that would be highly acceptable as food under the controlled environment of a spacecraft\n\n• onboard hydrolysis? convert wool and silk to food by partial hydrolysis"
+  },
+  {
+    "type": "content",
+    "title": "“The possibility of reuse must be considered”",
+    "bullets": [
+      "Over the course of three years, 4 people generate ~1000 lbs of feces",
+      "Direct water recycling is available at NASA Ames",
+      "Understandably, people are not ready for toilet to tap"
+    ],
+    "notes": "• …this includes feces - over the course of three years, 4 people generate ~1000 lbs of feces, “the possibility of reuse must be considered”\n\n• direct water recycling is available at NASA Ames, yes that means what you think it means\n\n• Not only NASA Ames drinks urine - Orange County does it too, “Orange County pumps theirs into the ground for a while before they call it drinking water again”\n\n• there is no technical justification for what they're doing, it's psychosocial and political - people are not ready for toilet to tap"
+  },
+  {
+    "type": "content",
+    "title": "Is Mars worth it?",
+    "bullets": [
+      "Estimated cost of manned mission is $500 billion",
+      "Same as Iraq war (to date of writing in 2010)"
+    ],
+    "notes": "• not “is Mars possible” but “is Mars worth it?”\n\n• est cost of manned mission is $500 billion, same as Iraq war (to date of writing)"
+  },
+  {
+    "type": "content",
+    "title": "“Let's go out and play.”",
+    "body": "“Yes, the money could be better spent on Earth. But would it? Since when has money saved by government redlining been spent on education and cancer research? It is always squandered. Let's squander some on Mars. Let's go out and play.” -Mary Roach",
+    "notes": "• “Yes, the money could be better spent on Earth. But would it? Since when has money saved by government redlining been spent on education and cancer research? It is always squandered. Let's squander some on Mars. Let's go out and play.”"
+  },
+  {
+    "type": "content",
+    "title": "Conclusion",
+    "bullets": [
+      "Overall I enjoyed the book, much more consistently entertaining than the one I read last year (Fuzz)",
+      "Lots more details that I didn't go into, although at times it felt like the title of the book wasn't totally related",
+      "Overall rating: 4/5"
+    ],
+    "notes": ""
   },
   {
     "type": "leaderboard",

@@ -19,9 +19,11 @@
     cleanName,
     submitAnswer,
     watch,
+    joinedPeople,
     NAME_MAX,
   } from '../lib/quiz.svelte.js';
   import { standings } from '../lib/scoring.js';
+  import PeopleList from '../components/PeopleList.svelte';
 
   let authError = $state('');
   let name = $state('');
@@ -51,6 +53,7 @@
   });
 
   const uid = $derived(authState.user?.uid);
+  const people = $derived(joinedPeople());
   const me = $derived(uid ? roster.list[uid] : null);
   const slide = $derived(slides[currentIndex()]);
   const question = $derived(
@@ -266,6 +269,12 @@
           Tap your answer.
         {/if}
       </p>
+    {:else if slide.type === 'intro'}
+      <main class="waiting center">
+        <p class="muted">Question {questions.indexOf(slide.question) + 1} of {questions.length}</p>
+        <h1>Get ready!</h1>
+        <p class="muted">Read the question on the main screen — answer buttons appear here next.</p>
+      </main>
     {:else if slide.type === 'leaderboard' && mine}
       <main class="waiting center">
         <p class="muted">{slide.title ?? 'Leaderboard'}</p>
@@ -277,6 +286,10 @@
       <main class="waiting center">
         <h1>You're in!</h1>
         <p class="muted">Watch the main screen — answer buttons appear here when a question is up.</p>
+        <div class="people">
+          <p class="muted">{people.length} joined</p>
+          <PeopleList {people} meUid={uid} />
+        </div>
       </main>
     {/if}
   </div>
@@ -336,6 +349,9 @@
     text-transform: none;
   }
   .countdown.urgent { color: var(--wrong); }
+
+  .people { margin-top: 1.5rem; font-size: 0.95rem; width: 100%; max-width: 420px; }
+  .people :global(ul) { justify-content: center; }
 
   .result {
     flex: 1;

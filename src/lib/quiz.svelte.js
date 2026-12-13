@@ -37,6 +37,13 @@ export function watchRoster() {
   );
 }
 
+// Joined participants as an array, in the order they joined.
+export function joinedPeople() {
+  return Object.entries(roster.list)
+    .map(([uid, p]) => ({ uid, ...p }))
+    .sort((a, b) => (a.joinedAt ?? 0) - (b.joinedAt ?? 0));
+}
+
 export function cleanName(name) {
   return name.trim().replace(/\s+/g, ' ').slice(0, NAME_MAX);
 }

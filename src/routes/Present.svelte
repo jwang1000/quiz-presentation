@@ -13,7 +13,7 @@
     sessionStatus,
   } from '../lib/session.svelte.js';
   import { authState, ensureParticipantAuth } from '../lib/auth.svelte.js';
-  import { roster, watchRoster, watch } from '../lib/quiz.svelte.js';
+  import { roster, watchRoster, watch, joinedPeople } from '../lib/quiz.svelte.js';
   import { keepAwake } from '../lib/wakelock.js';
   import { standings } from '../lib/scoring.js';
 
@@ -128,6 +128,7 @@
           {q}
           {playerCount}
           {entries}
+          people={!localMode && status === 'active' ? joinedPeople() : undefined}
           secondsLeft={secondsLeft(q)}
         />
       </div>
