@@ -13,6 +13,7 @@
     "bullets": [
       "Questions appear on this screen and answer on your phone",
       "Faster correct answers earn more points",
+      "Change your answer at any point before the time is up",
       "You'll get a preview of the question before time starts"
     ],
     "image": "images/phone-quiz.svg",
@@ -144,15 +145,6 @@
       "Doing deep research like geology or biology requires thousands of specialized robots... or a few humans"
     ],
     "notes": ""
-  },
-  {
-    "type": "content",
-    "title": "Fun Fact",
-    "bullets": [
-      "Fun fact: There is oxygen in Canada, so why wear a spacesuit?",
-      "Burden the wearer and see what problems develop when doing tasks and using tools"
-    ],
-    "notes": "• fun fact: there is oxygen in Canada, so why wear a spacesuit at the simulated Moon base?\n\n• just need to burden the wearer and restrict their movements and field of view in the same manner as an astronaut will be burdened and restricted - see what problems develop when doing tasks and using tools"
   },
   {
     "type": "leaderboard",
