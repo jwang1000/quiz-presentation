@@ -4,7 +4,7 @@
     "title": "Packing For Mars",
     "body": "Scan the QR code or go to the URL below",
     "showJoinQR": true,
-    "image": "images/mars.svg",
+    "image": "images/mars.png",
     "notes": "Wait for everyone to join before starting."
   },
   {
@@ -12,7 +12,8 @@
     "title": "How it works",
     "bullets": [
       "Questions appear on this screen and answer on your phone",
-      "Faster correct answers earn more points"
+      "Faster correct answers earn more points",
+      "You'll get a preview of the question before time starts"
     ],
     "image": "images/phone-quiz.svg",
     "imageAlt": "A big screen showing a question and a phone with four colored answer buttons",
@@ -21,6 +22,7 @@
   {
     "type": "content",
     "title": "Packing for Mars by Mary Roach",
+    "image": "images/packing_for_mars.jpg",
     "bullets": [
       "What things do we need to survive and thrive?",
       "What happens to you when you can't walk for a year?",
@@ -52,6 +54,7 @@
     "type": "question",
     "id": "q1",
     "prompt": "How did JAXA test astronaut candidates to see how they hold up under stress and isolation?",
+    "image": "images/jaxa.jpg",
     "options": [
       "Sit through 72 straight hours of karaoke",
       "Fold 1,000 paper cranes",
@@ -67,7 +70,7 @@
     "title": "Fitting in with the crew",
     "bullets": [
       "90% of a typical ISS mission is rote maintenance",
-      "One applicant was previously eliminated because he was unable to express his irritation",
+      "One JAXA applicant was previously eliminated because he was unable to express his irritation",
       "Another was eliminated because he expressed too much irritation",
       "Going to Mars requires someone \"aggressive\" and \"creative\""
     ],
@@ -122,6 +125,7 @@
   {
     "type": "content",
     "title": "Devon Island",
+    "image": "images/devon_island.webp",
     "bullets": [
       "Far from supplies and completely uninhabited",
       "Doing science here (like geology) is a lesson in extreme planning",
@@ -129,6 +133,17 @@
       "High autonomy = generally happier and more creative astronauts"
     ],
     "notes": "• Devon Island is far from supplies (the book cites thousands of miles) and completely uninhabited, doing science here (like geology) is a lesson in extreme planning - better figure out the number of people needed for a mission, or how the rover performs, or amount of oxygen used, here rather than on the Moon or Mars\n\n• 2 week EVAs and trips to Mars - autonomy is the topic of the moment among space psychologists, astronauts often complain to flight surgeons about not being allowed to make their own schedules and decisions about their work\n\n• high autonomy = generally happier and more creative astronauts"
+  },
+  {
+    "type": "content",
+    "title": "Why not robots?",
+    "image": "images/curiosity.jpg",
+    "bullets": [
+      "So much preparation, why don't we send robots instead?",
+      "Doing basic analysis is fine",
+      "Doing deep research like geology or biology requires thousands of specialized robots... or a few humans"
+    ],
+    "notes": ""
   },
   {
     "type": "content",
@@ -146,7 +161,7 @@
   {
     "type": "question",
     "id": "q3",
-    "prompt": "True or false: astronauts at the International Space Station experience zero gravity because they are too far from Earth to experience gravity",
+    "prompt": "True or false: astronauts at the International Space Station experience zero gravity because they are too far from Earth.",
     "options": [
       "True",
       "False"
@@ -179,6 +194,13 @@
   },
   {
     "type": "content",
+    "title": "How to test 0g on Earth?",
+    "image": "images/zero_gravity_flight.svg",
+    "bullets": [],
+    "notes": ""
+  },
+  {
+    "type": "content",
     "title": "Turns out everything floats",
     "bullets": [
       "From the parabolic flights: water in a cup became an “amoeboid mass” that levitates from the cup",
@@ -201,6 +223,7 @@
     "type": "question",
     "id": "q4",
     "prompt": "Senator Jake Garn got so space sick on his 1985 shuttle flight that he became an informal unit of measurement. What does \"one Garn\" mean?",
+    "image": "images/GarnNASA.jpg",
     "options": [
       "The most space sick a person can possibly get",
       "The amount of food one astronaut eats in a day",
@@ -224,6 +247,7 @@
   {
     "type": "content",
     "title": "The Mighty Astrochimp",
+    "image": "images/ham_1.jpg",
     "bullets": [
       "The classic, we default to testing with animals before humans",
       "Astrochimps - chimp astronauts that went to space to test the space capsules",
@@ -235,6 +259,7 @@
     "type": "question",
     "id": "q5",
     "prompt": "How were the Astrochimps used to test mental functioning in 0g?",
+    "image": "images/ham_2_before_takeoff.jpg",
     "options": [
       "Electroencephalogram (EEG) measured their brain activity",
       "Trained to pull levers on cue with banana pellets or electric shocks as reward/punishment",
@@ -248,18 +273,13 @@
   {
     "type": "content",
     "title": "Ham and Enos",
+    "image": "images/ham_3_receives_his_well_deserved_apple.jpg",
     "bullets": [
       "Ham was beloved, first successful return by NASA",
       "Enos was as unpopular as Ham was beloved, super mean",
       "Astronaut Alan Shepard didn't like the Astrochimps going first"
     ],
-    "notes": "• Ham was beloved, first successful return by NASA\n\n• Enos was as unpopular as Ham was beloved, super mean - nicknamed “Enos the Penis” because he was a dick\n\n• astronaut Alan Shepard actually didn't like this, “to be preceded by a chimpanzee was just a blow to their ego”"
-  },
-  {
-    "type": "content",
-    "title": "“That was a mindboggler”",
-    "body": "“To prove that a suit was safe for a man, we were going to test it on a chimp, but to prove the suit was safe for a chimp, we had to test it on a man” - Joe McMann, coauthor of U.S. Spacesuits",
-    "notes": "• “To prove that a suit was safe for a man, we were going to test it on a chimp, but to prove the suit was safe for a chimp, we had to test it on a man” - Joe McMann, U.S. Spacesuits coauthor, “That was a mindboggler”"
+    "notes": "Pic: Ham after landing! • Ham was beloved, first successful return by NASA\n\n• Enos was as unpopular as Ham was beloved, super mean - nicknamed “Enos the Penis” because he was a dick\n\n• astronaut Alan Shepard actually didn't like this, “to be preceded by a chimpanzee was just a blow to their ego”"
   },
   {
     "type": "leaderboard",
@@ -269,6 +289,7 @@
     "type": "question",
     "id": "q6",
     "prompt": "On Gemini VII in 1965, Frank Borman and Jim Lovell spent 14 days together in a tiny capsule. What couldn't they do the whole time?",
+    "image": "images/gemini_vii.jpg",
     "options": [
       "Talk to each other",
       "Sleep at the same time",
@@ -318,6 +339,7 @@
   {
     "type": "content",
     "title": "Using the toilet in space",
+    "image": "images/nasa_toilet.webp",
     "bullets": [
       "The opening to a space shuttle toilet is 4 inches across",
       "Air flow in the toilet to help “pull” the logs away since there is no gravity"
@@ -361,11 +383,12 @@
     ],
     "correct": 1,
     "timeLimit": 30,
-    "notes": "• Nobody would claim who made it, funnily enough\n\n• “escapees”, free floating material, commonly plagued the crews\n\n• can insert Apollo 10 transcript - page 273"
+    "notes": "• Nobody would claim who made it, funnily enough\n\n• “escapees”, free floating material, commonly plagued the crews\n\n• and fecal bags could burst if the germicide was not massaged all the way through"
   },
   {
     "type": "content",
     "title": "We need to test these toilets!",
+    "image": "images/apollo_fecal_bag.webp",
     "bullets": [
       "If the space toilets break, the emergency backup is the fecal bag",
       "Testing is done on the parabolic flights",
@@ -378,17 +401,17 @@
     "title": "Simulating poop",
     "bullets": [
       "Brownie mix, peanut butter, pumpkin pie filling, mashed potatoes - not great",
-      "Refried beans are surprisingly good"
+      "Refried beans are surprisingly good",
+      "NASA Ames simulant has eight ingredients including miso, peanut oil, psyllium, cellulose, and “dried coarsely ground vegetable matter”... and E.coli"
     ],
-    "notes": "• other ways to test zero gravity toilet - can try to simulate feces\n\n• brownie mix, peanut butter, pumpkin pie filling, mashed potatoes - not great\n\n• refried beans are surprisingly good (although protein content is too high), look and behave so much like human stool"
+    "notes": "• other ways to test zero gravity toilet - can try to simulate feces\n\n• brownie mix, peanut butter, pumpkin pie filling, mashed potatoes - not great\n\n• refried beans are surprisingly good (although protein content is too high), look and behave so much like human stool\n\n E.coli content (like normal stool) is 30%"
   },
   {
     "type": "content",
     "title": "Toilets and female astronauts",
     "bullets": [
-      "Apparently difficulty of toilet design caused female astronauts to not be considered through a lot of history",
-      "But not all design, LBJ wrote “Let's stop this now” on a letter urging NASA to let female pilots apply",
-      "Enough about waste, we need to eat something to make it in the first place"
+      "Apparently the difficulty of toilet design caused female astronauts to not be considered through a lot of history of NASA",
+      "But not all of it was design, LBJ wrote “Let's stop this now” on a letter urging NASA to let female pilots apply"
     ],
     "notes": "• odd factor of toilets - caused female astronauts to not be considered through a lot of history - couldn't use a condom-ended in-suit urine collection device\n\n• not to say misogyny wasn't a problem, LBJ wrote “Let's stop this now” on a letter urging NASA to let female pilots apply\n\n• well enough about waste, we need to eat things to make it in the first place!"
   },
@@ -399,6 +422,7 @@
   {
     "type": "content",
     "title": "Food for astronauts",
+    "image": "images/food_cube.jpg",
     "bullets": [
       "Must be lightweight",
       "Must be compact",
@@ -424,12 +448,14 @@
   {
     "type": "content",
     "title": "Food Cubes",
+    "image": "images/food_cube_2.jpg",
     "bullets": [
       "Consistently brought back despite poor reviews",
       "Rehydrated with your own saliva",
-      "Even more unliked than food cubes: liquid diets"
+      "Even more unliked than food cubes: liquid diets",
+      "Food tubes were also tried early on, although they are only really used by military pilots now"
     ],
-    "notes": "• cube foods were consistently brought back, even though they needed to be rehydrated with your own saliva “by holding them in the mouth for 10 seconds”, were a predictable spirit dampener for weeklong missions\n\n• one thing was tested and found to be even more unliked: liquid diets (milkshakes only among other varieties tested)"
+    "notes": "• cube foods were consistently brought back, even though they needed to be rehydrated with your own saliva “by holding them in the mouth for 10 seconds”, were a predictable spirit dampener for weeklong missions\n\n• one thing was tested and found to be even more unliked: liquid diets (milkshakes only among other varieties tested)\n\ntubes are hated because “they could not see or smell what they were eating”, bypassing the two quality control systems available to the human organism"
   },
   {
     "type": "question",
@@ -453,13 +479,13 @@
       "Liking the food isn't a part of it",
       "The mentality evidently carried over to NASA"
     ],
-    "notes": "• vets in charge of feeding research animals or livestock were concerned with cost, ease of use, and avoiding health problems - liking the food isn't a part of it\n\n• “the vets would say, ‘when I feed animals, I just mix up a bag of feed and take it out there and they get everything they need. Why can't we do that with astronauts?'”"
+    "notes": "• vets in charge of feeding research animals or livestock were concerned with cost, ease of use, and avoiding health problems - liking the food isn't a part of it\n\n• “the vets would say, ‘when I feed animals, I just mix up a bag of feed and take it out there and they get everything they need. Why can't we do that with astronauts?'”\n\nNorman Heidelbaugh, 1967: pellet formula foods, top two ingredients by weight are coffee-mate “coffee whitener” and dextrose/maltose - caloric density would be sufficient to provide 2600 kcal from 37 cubic inches of food"
   },
   {
     "type": "content",
     "title": "Even more extreme",
     "bullets": [
-      "“If it were possible to find suitable astronauts who are obese”",
+      "Professor Lepkovsky: “If it were possible to find suitable astronauts who are obese”",
       "“An obese person with 20 kilograms of fat… carries reserves of 184000 calories”",
       "Think of the rocket fuel that could be saved by not launching any food at all!"
     ],
@@ -467,10 +493,10 @@
   },
   {
     "type": "content",
-    "title": "Think outside the box for long trips",
+    "title": "Think outside the box",
     "bullets": [
       "This \"extreme thinking\" does have its merits, because going to Mars is extreme by definition",
-      "What if astronauts could eat their dirty clothes?",
+      "i.e. What if astronauts could eat their dirty clothes instead of having to wash them?",
       "4-man space crew would go through ~120 lbs of clothing in 90 days",
       "For a 3 year Mars mission, that's 1440 lbs"
     ],
@@ -479,6 +505,7 @@
   {
     "type": "content",
     "title": "“The possibility of reuse must be considered”",
+    "image": "images/ames.jpg",
     "bullets": [
       "Over the course of three years, 4 people generate ~1000 lbs of feces",
       "Direct water recycling is available at NASA Ames",
@@ -489,6 +516,7 @@
   {
     "type": "content",
     "title": "Is Mars worth it?",
+    "image": "images/mars.png",
     "bullets": [
       "Estimated cost of manned mission is $500 billion",
       "Same as Iraq war (to date of writing in 2010)"
@@ -504,12 +532,13 @@
   {
     "type": "content",
     "title": "Conclusion",
+    "image": "images/packing_for_mars.jpg",
     "bullets": [
-      "Overall I enjoyed the book, much more consistently entertaining than the one I read last year (Fuzz)",
+      "Overall I enjoyed the book, much more consistently entertaining than the one I read last year (Fuzz: When Nature Breaks the Law)",
       "Lots more details that I didn't go into, although at times it felt like the title of the book wasn't totally related",
       "Overall rating: 4/5"
     ],
-    "notes": ""
+    "notes": "Tons of general space history not specific to going to Mars \n\n and rumours about sex lol"
   },
   {
     "type": "leaderboard",
